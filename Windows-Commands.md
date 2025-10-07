@@ -1,0 +1,1 @@
+`[command] | Tee-Object -FilePath "C:\Users\[username]\[folder]\[filename].txt"` to print command output to a text file
